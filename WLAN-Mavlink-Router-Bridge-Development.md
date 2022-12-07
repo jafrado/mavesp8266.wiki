@@ -3,22 +3,25 @@ I built my own hardware to fill a gap for what is commercially available. I have
 devs to test/refine and fly!
 
 ## Current setup
-- ESP32-WROOM-32U-N4 - https://jlcpcb.com/partdetail/EspressifSystems-ESP32_WROOM_32UN4/C328062
+- [ESP32-WROOM-32U-N4](https://jlcpcb.com/partdetail/EspressifSystems-ESP32_WROOM_32UN4/C328062)
 - Trace / Impedance matched UART routing for over 1 Megabaud with no errors
 - u.FL to WLAN module
 - Panduit PLT.6SM strain relief to RG158 coax
 - Mobile Mark PSKN3-24/55S 802.11 a/b/g/n WLAN antennas
 - Multiple WAN Radios (off-topic)
-- JST-GH Pixhawk2 / Dronecode / Ardupilot Telemetry port - https://jlcpcb.com/partdetail/Jst_SalesAmerica-SM06B_GHS_TB_LF_SN/C133065
-   - See also BM06 Pixhawk Standard Telemetry Port Pinout: https://raw.githubusercontent.com/pixhawk/Pixhawk-Standards/master/DS-009%20Pixhawk%20Connector%20Standard.pdf and repo root - https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-009%20Pixhawk%20Connector%20Standard.pdf
+- [JST-GH](https://jlcpcb.com/partdetail/Jst_SalesAmerica-SM06B_GHS_TB_LF_SN/C133065) Pixhawk2 / Dronecode / Ardupilot Telemetry port
+   - See also [BM06 Pixhawk Standard Telemetry Port Pinout](https://raw.githubusercontent.com/pixhawk/Pixhawk-Standards/master/DS-009%20Pixhawk%20Connector%20Standard.pdf) and [repo root](https://github.com/pixhawk/Pixhawk-Standards/)
    - 5V power and 3.3v TTL UART interface
    - Source up to 6S battery and onboard 5A Powersupply
 
 
 ## Next Revision
-- Migrate to ESP32-S3-WROOM-1U-N16 - https://jlcpcb.com/partdetail/3401550-ESP32_S3_WROOM_1UN16/C2980298 current module not recommended for new designs. 
-- USB Power 
+- Migrate to [ESP32-S3-WROOM-1U-N16](https://jlcpcb.com/partdetail/3401550-ESP32_S3_WROOM_1UN16/C2980298)
+  - [Datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
+- USB Power and IO
 - LORA E5 Standard (STM32WL
 - 5V Power input from Telemetry port
-- 2-4S Power 
+- 2-4S Lipo Battery Power 
 - USB for local bridging
+- Extend [PlatformIO S3 support](https://docs.platformio.org/en/latest/boards/espressif32/esp32-s3-devkitc-1.html) for 8MB PSRAM, 16MB FLASH
+
