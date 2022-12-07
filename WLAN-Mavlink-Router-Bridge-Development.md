@@ -18,6 +18,7 @@ devs to test/refine and fly!
 ## Next Revision
 - Migrate to [ESP32-S3-WROOM-1U-N16](https://jlcpcb.com/partdetail/3401550-ESP32_S3_WROOM_1UN16/C2980298)
   - [Datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
+  - [Technical Reference Manual (TRM)](https://www.espressif.com/sites/default/files/documentation/esp32-s3_technical_reference_manual_en.pdf)
 - USB Power and IO
 - LORA E5 Standard (STM32WL
 - 5V Power input from Telemetry port
