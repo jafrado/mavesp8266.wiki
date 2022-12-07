@@ -1,4 +1,6 @@
-Notes on ESP82xx WLAN bridging for Drones. 
+Notes on ESP82xx WLAN bridging for Drones. I build drones in my free time - from heavy lift to fpv racer. I'm a PX4 poweruser so
+I built my own hardware to fill a gap for what is commercially available. I haven't decided to sell these yet, but looking for
+devs to test/refine and fly!
 
 ## Current setup
 - ESP32-WROOM-32U-N4 - https://jlcpcb.com/partdetail/EspressifSystems-ESP32_WROOM_32UN4/C328062
@@ -14,8 +16,9 @@ Notes on ESP82xx WLAN bridging for Drones.
 
 
 ## Next Revision
-- Switch to ESP32-S3-WROOM-1U-N16 - https://jlcpcb.com/partdetail/3401550-ESP32_S3_WROOM_1UN16/C2980298
+- Migrate to ESP32-S3-WROOM-1U-N16 - https://jlcpcb.com/partdetail/3401550-ESP32_S3_WROOM_1UN16/C2980298 current module not recommended for new designs. 
 - USB Power 
+- LORA E5 Standard (STM32WL
 - 5V Power input from Telemetry port
 - 2-4S Power 
 - USB for local bridging
