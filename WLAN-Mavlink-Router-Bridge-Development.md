@@ -45,3 +45,40 @@ This is not an exhaustive list but rather baselines which have been used with gr
 - USB for local bridging
 - Extend [PlatformIO S3 support](https://docs.platformio.org/en/latest/boards/espressif32/esp32-s3-devkitc-1.html) for 8MB PSRAM, 16MB FLASH
 
+# SDK Notes
+## ESP8266
+The original port uses `platform = espressif8266@2.0.4` in the `platformio.ini` file.
+
+## ESP32-WROOM
+This is the new Dual-Core module from Espressif which features an external u.FL cable. For most use cases, this is the module to use due to its prevalence, simple module design, and low cost. Performance is quite good, especially with an external antenna. To build for this platform, you must have `platform=espressif32` in your `platformio.ini` configuration file. Notable is the define `ARDUINO_ESP32_DEV` which is set when building and using the Arduino framework on ESP32 architecture modules. 
+
+## ESP32-S3
+This is a newer module from Espressif which includes USB and a BTLE core (among other things). It is NOT pin-out compatible
+with the ESP32-WROOM module. To build for this platform, you must have `platform = espressif32@2.0.5` in your `platformio.ini` file. Notable is the define `ARDUINO_ESP32S3_DEV` which is set when building and using the Arduino framework on ESP32S3 architecture modules.
+
+## ESP32-C3
+This is an even more recent version of ESP32 which uses a RISCV processor core. More details to follow. 
+
+# Programming notes
+
+## ESP32WROOM
+
+The best overall way to program this module is with esp-prog, this is the official programmer for ESP modules. It can be purchased
+from Digikey as [ESP-PROG](https://www.digikey.com/en/products/detail/espressif-systems/ESP-PROG/10259352). Connect TDI/TMS/TDO/TCK
+and Ground. To make the module go into bootloader mode, follow these steps:
+
+ - To go into boot-loader mode, set these boot-straps (most all boards have a RESET and IO0 or BOOT jumper):
+    - BOOT0 pin strapped to ground (IO0 pulled low).
+    - RESET jumpered (RESET pulled low)
+ - Now power-up the board
+ - Wait 2 seconds to ensure power is stable, remove Reset Jumper
+ - Insert Reset Jumper, wait 1 second, remove reset jumper
+ - System is now ready to be programmed via esp-prog
+
+When a stable firmware is installed, you'll find that esp-prog just works without any boot-strapping. However, sometimes you'll inadvertently leave the system in a bad state and the above procedure should be used.
+
+
+
+
+
+
