@@ -1,6 +1,6 @@
 Notes on ESP82xx WLAN bridging for Drones. I build drones in my free time - from heavy lift to fpv racer. I'm a PX4 poweruser so
-I built my own hardware to fill a gap for what is commercially available. I haven't decided to sell these yet, but looking for
-devs to test/refine and fly!
+I built my own hardware to fill the gap for what is not commercially available. I haven't decided to sell these yet, but looking for
+devs to test/refine and fly; contact me if you're interested. 
 
 # Supported Platforms
 
@@ -58,6 +58,10 @@ with the ESP32-WROOM module. To build for this platform, you must have `platform
 
 ## ESP32-C3
 This is an even more recent version of ESP32 which uses a RISCV processor core. More details to follow. 
+# PlatformIO Debugging notes
+
+## Verbose
+Add the option `build_flags = -v` to get all compiler output. Useful to see what is defined for the build.
 
 # Programming notes
 
