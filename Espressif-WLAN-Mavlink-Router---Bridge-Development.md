@@ -32,7 +32,7 @@ This is not an exhaustive list but rather baselines which have been used with gr
 ## ESP32-S3-DevKitM-1 (for firmware development) - In progress
 - [PlaformIO Support](https://docs.platformio.org/en/latest/boards/espressif32/esp32-s3-devkitc-1.html)
 - [ESP32-S3-DEVKITM-1 Board](https://au.mouser.com/ProductDetail/356-ESP32S3DEVKTM1N8)
-- [ESP32-S3-DEVKITM-1 Espressif Documentation] (https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/hw-reference/esp32s3/user-guide-devkitm-1.html)
+- [ESP32-S3-DEVKITM-1 Espressif Documentation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/hw-reference/esp32s3/user-guide-devkitm-1.html)
 
 
 ## Goose ESP32-S3 Next Revision (Flight Hardware) - In Progress
@@ -95,6 +95,9 @@ This system uses `esptool` as can be seen with the line `upload_protocol=esptool
  - System is now ready to be programmed via esptool 
  - Issue the build/program command `platformio run -e esp32-s3-devkitm-1 -t upload`
 
+## Other S3
+Here is a [good thread](https://community.platformio.org/t/esp32-board-selection/17331/18) on debugging various ESP32 modules.
+Included is the reference schematic as found in the Espressif documentation and related notes.
 
 
 
