@@ -31,7 +31,9 @@ This is not an exhaustive list but rather baselines which have been used with gr
 
 ## ESP32-S3-DevKitM-1 (for firmware development) - In progress
 - [PlaformIO Support](https://docs.platformio.org/en/latest/boards/espressif32/esp32-s3-devkitc-1.html)
-- [ESP32-S3-DEVKITM-1](https://au.mouser.com/ProductDetail/356-ESP32S3DEVKTM1N8)
+- [ESP32-S3-DEVKITM-1 Board](https://au.mouser.com/ProductDetail/356-ESP32S3DEVKTM1N8)
+- [ESP32-S3-DEVKITM-1 Espressif Documentation] (https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/hw-reference/esp32s3/user-guide-devkitm-1.html)
+
 
 ## Goose ESP32-S3 Next Revision (Flight Hardware) - In Progress
 - All of original board and ...
