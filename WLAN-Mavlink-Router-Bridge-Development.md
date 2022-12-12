@@ -31,7 +31,7 @@ This is not an exhaustive list but rather baselines which have been used with gr
 
 ## ESP32-S3-DevKitM-1 (for firmware development) - In progress
 - [PlaformIO Support](https://docs.platformio.org/en/latest/boards/espressif32/esp32-s3-devkitc-1.html)
-- [ESP32-S3-DEVKITC-1](https://au.mouser.com/ProductDetail/356-ESP32S3DEVKTM1N8)
+- [ESP32-S3-DEVKITM-1](https://au.mouser.com/ProductDetail/356-ESP32S3DEVKTM1N8)
 
 ## Goose ESP32-S3 Next Revision (Flight Hardware) - In Progress
 - All of original board and ...
@@ -58,6 +58,8 @@ with the ESP32-WROOM module. To build for this platform, you must have `platform
 
 ## ESP32-C3
 This is an even more recent version of ESP32 which uses a RISCV processor core. More details to follow. 
+
+
 # PlatformIO Debugging notes
 
 ## Verbose
