@@ -1,6 +1,23 @@
-Notes on ESP82xx WLAN bridging for Drones. I build drones in my free time - from heavy lift to fpv racer. I'm a PX4 poweruser so
-I built my own hardware to fill the gap for what is not commercially available. I haven't decided to sell these yet, but looking for
-devs to test/refine and fly; contact me if you're interested. 
+Notes on ESP82xx WLAN modules for MAV relay/router/bridge development.
+
+
+# Supported [Modules](https://www.espressif.com/en/products/devkits)
+  - ESP8266 (Original)
+    - Modules :[ESP-WROOM-02D](https://www.espressif.com/sites/default/files/documentation/esp-wroom-02u_esp-wroom-02d_datasheet_en.pdf)
+[ESP-WROOM-02U](https://www.espressif.com/sites/default/files/documentation/esp-wroom-02u_esp-wroom-02d_datasheet_en.pdf),[ESP8266EX](http://espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf)
+  - ESP32 Series
+    - Modules: [ESP32-WROOM-32E](https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf),[ESP32-WROOM-32UE](https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf),[ESP32­-WROOM­-DA](https://www.espressif.com/sites/default/files/documentation/esp32-wroom-da_datasheet_en.pdf),
+[ESP32-WROVER-E](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-e_esp32-wrover-ie_datasheet_en.pdf),
+[ESP32-WROVER-IE](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-e_esp32-wrover-ie_datasheet_en.pdf),
+  - ESP32-S3 Series
+    - Modules: [ESP32-S3-WROOM-1](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf),
+[ESP32-S3-WROOM-1U](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf),
+[ESP32-S3-WROOM-2](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf),
+[ESP32-S3-WROOM-2U](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf),[ESP32-S3-MINI-1](https://www.espressif.com/sites/default/files/documentation/esp32-s3-mini-1_mini-1u_datasheet_en.pdf),
+[ESP32-S3-MINI-1U](https://www.espressif.com/sites/default/files/documentation/esp32-s3-mini-1_mini-1u_datasheet_en.pdf)
+  - ESP32-C3 Series
+    - Modules: [ESP32-C3-MINI-1](https://www.espressif.com/sites/default/files/documentation/esp32-c3-mini-1_datasheet_en.pdf), [ESP32-C3-MINI-1U](https://www.espressif.com/sites/default/files/documentation/esp32-c3-mini-1_datasheet_en.pdf)
+ 
 
 # Supported Platforms
 
@@ -105,8 +122,6 @@ This system uses `esptool` as can be seen with the line `upload_protocol=esptool
 ## Other ESP32-S3 Notes
 Here is a [good thread](https://community.platformio.org/t/esp32-board-selection/17331/18) on debugging various ESP32 modules.
 Included is the reference schematic as found in the Espressif documentation and related notes.
-
-
 
 
 
