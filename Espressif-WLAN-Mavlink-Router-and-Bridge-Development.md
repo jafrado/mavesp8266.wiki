@@ -18,6 +18,7 @@ This is not an exhaustive list but rather baselines which have been used with gr
 
 ## Maverick Router ESP32 WROOM setup (Flight Hardware) - Stable
 - [ESP32-WROOM-32U-N4](https://jlcpcb.com/partdetail/EspressifSystems-ESP32_WROOM_32UN4/C328062)
+- See ESP32-WROOM-32UE [Datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf)
 - Trace / Impedance matched UART routing for over 1 Megabaud with no errors
 - u.FL to WLAN module
 - Panduit PLT.6SM strain relief to RG158 coax
@@ -33,6 +34,8 @@ This is not an exhaustive list but rather baselines which have been used with gr
 - [PlaformIO Support](https://docs.platformio.org/en/latest/boards/espressif32/esp32-s3-devkitc-1.html)
 - [ESP32-S3-DEVKITM-1 Board](https://www.mouser.com/ProductDetail/356-ESP32S3DEVKTM1N8)
 - [ESP32-S3-DEVKITM-1 Espressif Documentation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/hw-reference/esp32s3/user-guide-devkitm-1.html)
+- See ESP32-S3 [Datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf)
+- See ESP32-S3-DevKitM-1 [User Guide](https://www.mouser.com/pdfDocs/Espressif-ESP32-S3-User-Guide-devkitc-1-26-22.pdf)
 
 
 ## Goose ESP32-S3 Next Revision (Flight Hardware) - In Progress
@@ -68,6 +71,10 @@ This is an even more recent version of ESP32 which uses a RISCV processor core. 
 Add the option `build_flags = -v` to get all compiler output. Useful to see what is defined for the build.
 
 # Programming notes
+## esp-prog
+If you want to do anything serious with these modules, spend the $20 and get the [ESP-PROG](https://www.digikey.com/en/products/detail/espressif-systems/ESP-PROG/10259352)  programmer, yes, you can do it with an FTDI cable, but this is officially supported hardware. 
+- ESP-PROG [Intro](https://media.digikey.com/pdf/Data%20Sheets/Espressif%20PDFs/Intro_to_the_ESP-Prog_Brd_Web.pdf) PDF
+- ESP-PROG [Intro](https://espressif-docs.readthedocs-hosted.com/projects/espressif-esp-iot-solution/en/latest/hw-reference/ESP-Prog_guide.html) Official Users Manual
 
 ## ESP32WROOM
 
@@ -95,7 +102,7 @@ This system uses `esptool` as can be seen with the line `upload_protocol=esptool
  - System is now ready to be programmed via esptool 
  - Issue the build/program command `platformio run -e esp32-s3-devkitm-1 -t upload`
 
-## Other S3
+## Other ESP32-S3 Notes
 Here is a [good thread](https://community.platformio.org/t/esp32-board-selection/17331/18) on debugging various ESP32 modules.
 Included is the reference schematic as found in the Espressif documentation and related notes.
 
