@@ -78,8 +78,18 @@ and Ground. To make the module go into bootloader mode, follow these steps:
  - Wait 2 seconds to ensure power is stable, remove Reset Jumper
  - Insert Reset Jumper, wait 1 second, remove reset jumper
  - System is now ready to be programmed via esp-prog
+ - Issue the build/program command `platformio run -e espwroom32 -t upload`
 
 When a stable firmware is installed, you'll find that esp-prog just works without any boot-strapping. However, sometimes you'll inadvertently leave the system in a bad state and the above procedure should be used.
+
+## ESP32-S3-DevKitM-1
+
+This system uses `esptool` as can be seen with the line `upload_protocol=esptool` in the `platformio.ini` file. This board has a dedicated USB port for programming separate from the USB UART connection. To program follow these steps:
+ - Connect the USB port to your host system (where you are running platformio)
+ - On the target, press and hold down the BOOT button
+ - Press reset button a couple times (you will see the built-in program stop as the WS2812 RGB LED will no longer blink)
+ - System is now ready to be programmed via esptool 
+ - Issue the build/program command `platformio run -e esp32-s3-devkitm-1 -t upload`
 
 
 
